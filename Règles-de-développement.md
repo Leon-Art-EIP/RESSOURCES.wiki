@@ -4,7 +4,7 @@
 
 Les commits doivent respecter les règles suivantes :
 
-- Le préfixe doit être soit `[ADD]`, `[DEL]` ou `[FIX]`, suivi d'une description concise du changement effectué. Par exemple : `[ADD] Ajout de la fonction de login`.
+- Le préfixe doit être soit `[ADD]`, `[DEL]` ou `[FIX]`, suivi d'une description concise en anglais du changement effectué. Par exemple : `[ADD] login system now working with JWT token`.
 
 ## Les pull requests (PR)
 
